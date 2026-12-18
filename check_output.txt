@@ -1,0 +1,8 @@
+66 missing normalization controls detected
+66 weights; 576 strict improvements; 36 wrong-sign controls detected
+peak relative minimum / absolute slope residual: 1.3424e-98
+36 trials: production, raw and replaced defect and covariance maximum errors [1.70530257e-13 6.10644840e-16 7.28365273e-16 1.33226763e-15]
+minimum error when ignoring boundary term 0.020988261927336327
+rank two, two-mode finite-photon gaps (nats) [0.5553748883931612, 1.0930053812460314, 1.1744901577623692, 0.5791739193213203]
+960 maps, largest squared norm after the improvement 0.7886526027454108
+obstruction to uniform two-sided improvement: [0.9419590494346021, 0.9944765981710368, 0.9994503919525883, 0.9999945069083828]
