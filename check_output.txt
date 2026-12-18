@@ -6,3 +6,10 @@ minimum error when ignoring boundary term 0.020988261927336327
 rank two, two-mode finite-photon gaps (nats) [0.5553748883931612, 1.0930053812460314, 1.1744901577623692, 0.5791739193213203]
 960 maps, largest squared norm after the improvement 0.7886526027454108
 obstruction to uniform two-sided improvement: [0.9419590494346021, 0.9944765981710368, 0.9994503919525883, 0.9999945069083828]
+18 two-port tests; max generator, raw, mixed errors: [1.90965950e-15 3.74700334e-16 4.45011298e-16]
+12 nonvacuum tests; min errors omitting corrections: [1.08774214e-04 7.39129461e-05 1.22679245e-04]
+cutoffs: [4, 8, 16, 32, 64, 128, 256]
+D for reference mixture: [0.26102381 0.12757791 0.06202586 0.03032808 0.01493627 0.00739795
+ 0.00367827]
+tail log-cost alone for exp(-m^3): [ 0.86588881  1.95835971  4.16819133  8.60070763 17.47222107 35.2184953
+ 70.71266827]

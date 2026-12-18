@@ -8,3 +8,12 @@
 * 07:24–07:33. Wrote the argument, rechecked every weight, the factor w, centering, weighted trace domains and order of limits. Added a large-frequency obstruction and stress-tested 960 maps. Checked the PDF, credit and scope, including equal input and output reference temperatures.
 
 [Technical excerpts with UTC timestamps](trace/actions.jsonl) include condensed calls, working drafts and selected output extracts, not a full transcript. Empty outputs include draft writes. Use the paper and final scripts for the corrected statements.
+
+## Revision for [#2788](https://github.com/OpenRSI-Foundation/physics-commons/issues/2788#issuecomment-7835573302)
+
+* 08:57–08:59 UTC. Rechecked the listing, earlier issues, [1] at the pinned PDF and its statement on attainment. The constrained minimum belongs to earlier work. Only the finite-energy inequality [1, (1.3)] is assumed from that manuscript. Reframed the submission as the equality refinement.
+* 09:00–09:02. Checked the parallel-sum construction of the extra weight and derived its integral representation. Completed the quadratic before estimating the strict term. Verified that it is the difference of the two tests that carries the surplus even for vacuum, and that the uniform bound needs only one sign.
+* 09:02–09:06. Worked through compactness, the finite-block variation, form domains, the two-port cutoff and the signed production identity. Ordered the trial cutoff, moment cost and replacement at fixed reference; took the reference limit separately. The construction needs neither a fourth moment of the original optimizer nor uniform constants over references.
+* 09:08–09:10. Reread the proof against the request and the hypothesis list. Added a separate beam splitter calculation using matrix exponentials, with vacuum, nonzero thermal means and equal input and environment parameters. Removing the finite-bath corrections fails the nonvacuum tests. With the rank-two heavy-tail input, the selection divergence went from 0.261 to 0.00368 nats across the tested cutoffs; an exponentially smaller admixture instead gave an increasing logarithmic tail cost. Checked the 14-page rendering, scope and diagnostics. The tests illustrate finite instances; the convergence proof is analytic.
+
+The appended UTC records contain edited descriptions of research actions and selected technical excerpts. Intermediate notation, equation numbers and draft text may differ from the manuscript.
